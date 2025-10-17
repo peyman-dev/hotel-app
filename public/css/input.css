@@ -161,3 +161,7 @@ body {
 .child-between {
     @apply child:flex child:items-center child:justify-between
 }
+
+.swal2-confirm {
+    @apply text-sm px-4 py-1.5 rounded-md hover:!opacity-90 !bg-primary-700
+}
