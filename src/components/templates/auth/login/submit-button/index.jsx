@@ -15,7 +15,7 @@ export default function SubmitButton() {
       focusConfirm: true,
     }).then((res) => {
       if (res.isConfirmed) {
-        navigate('/')
+        navigate("/");
       }
     });
   };

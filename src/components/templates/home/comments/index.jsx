@@ -6,7 +6,7 @@ import Comment from '../../../common/cards/comment/index.jsx'
 
 export default function Comments() {
     return (
-        <section className="my-[100px] container">
+        <section className="my-[100px] container w-[90%] mx-auto lg:w-full">
             <header >
                 <div className="center">
                     <Title title={"نظرات مشتریان"} />

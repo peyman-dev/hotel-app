@@ -1,7 +1,7 @@
 
 const authRoutes = ['login', 'register']
 
-const getAuthMethod = () => {
+export const getAuthMethod = () => {
     const pathname = window.location.pathname
     const method = pathname.split('/')[2]
 

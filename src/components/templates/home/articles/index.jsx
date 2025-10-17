@@ -50,8 +50,8 @@ export default function Articles() {
 
   ]
   return (
-    <section className='between mb-[100px] gap-5 container my-[100px]'>
-      <div className='min-w-[40%]'>
+    <section className='lg:between space-y-4 w-[90%] mx-auto lg:w-full mb-[100px] gap-5 container my-[100px]'>
+      <div className='w-full lg:min-w-[40%]'>
         <Title title={"بلاگ"} />
         <p className="mt-4 font-IranSans-DemiBold">
           آخرین اخبار معماری و طراحی در بخش بلاگ ما
@@ -71,7 +71,7 @@ export default function Articles() {
 
         </div>
       </div>
-      <div className='min-w-[60%]'>
+      <div className='w-full lg:min-w-[60%]'>
         <Swiper
           modules={Autoplay}
           autoplay={true}

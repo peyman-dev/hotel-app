@@ -2,22 +2,13 @@ import React from "react";
 import { Link, NavLink } from "react-router-dom";
 import isActived from "../../../../core/lib/isActived";
 import LoginOrSignup from "./elements/login-or-signup";
+import Logo from "./elements/logo";
 
 export default function Win() {
   return (
-    <nav className="bg-white  ic rounded-2xl px-8 py-8 shadow-xl  container between ">
+    <nav className="bg-white  ic rounded-2xl px-8 py-8 shadow-xl lg:!flex lg:!visible !hidden !invisible  container between ">
       <div>
-        <Link to={"/"} className="ic gap-2">
-          <div className="w-12 center h-12 my-auto text-white whitespace-pre- flex-wrap bg-primary-900 rounded-md">
-            <span className="pr-6 font-IranSans-DemiBold">صــــــــ</span>
-          </div>
-          <div>
-            <p className="text-sm font-IranSans-Bold text-secondary-900">
-              گروه صاد
-            </p>
-            <p className="text-secondary-500 text-xs">معماری و طراحی</p>
-          </div>
-        </Link>
+        <Logo />
       </div>
 
       <div className="ic gap-8">

@@ -1,10 +1,12 @@
-import React from 'react'
-import Desktop from './desktop/'
+import React from "react";
+import Desktop from "./desktop/";
+import MobileNavigation from "./mobile";
 
 export default function Header() {
   return (
-    <header className='pt-5'>
-        <Desktop />
+    <header className="lg:pt-5">
+      <Desktop />
+      <MobileNavigation />
     </header>
-  )
+  );
 }
