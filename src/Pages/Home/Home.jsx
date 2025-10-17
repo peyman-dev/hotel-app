@@ -1,7 +1,7 @@
 import React from 'react'
-import Header from '../../Components/Reusable/Header/Header'
-import Main from '../../Components/Pages/Home/Main/Main'
-import Footer from '../../Components/Pages/Home/Footer/Footer'
+import Header from '../../components/common/header'
+import Main from '../../components/templates/home/main'
+import Footer from '../../components/common/footer'
 // import Main from '../../Components/Pages/Home/Main/Main'
 
 export default function Home() {
